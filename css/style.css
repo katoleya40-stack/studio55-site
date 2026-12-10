@@ -145,3 +145,6 @@ footer a:hover{color:var(--gold)}
  .stats{gap:26px}
  .svc{flex-direction:column;gap:10px}
 }
+.video-showcase{background:var(--bg2)}
+.video-frame{max-width:960px;margin:0 auto;border-radius:18px;overflow:hidden;box-shadow:0 24px 60px rgba(0,0,0,.5);border:1px solid rgba(201,168,106,.25)}
+.video-frame video{display:block;width:100%;height:auto}
