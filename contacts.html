@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Контакты — STUDIO-55, Москва и Сочи</title>
+<meta name="description" content="Контакты STUDIO-55: шоурум в Москве, телефон, e-mail, форма заявки с расчётом стоимости остекления за 1 рабочий день. Работаем ежедневно 09:00–21:00.">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>
+ <div class="container nav">
+  <a class="logo" href="index.html">STUDIO<span>55</span></a>
+  <ul class="menu">
+   <li><a href="services.html">Услуги</a></li>
+   <li><a href="projects.html">Проекты</a></li>
+   <li><a href="about.html">О студии</a></li>
+   <li><a href="architects.html">Архитекторам</a></li>
+   <li><a href="news.html">Гайды</a></li>
+   <li><a class="active" href="contacts.html">Контакты</a></li>
+  </ul>
+  <a class="nav-phone" href="tel:+79000000000" aria-label="Позвонить">✆</a>
+  <button class="burger" id="burger" aria-label="Открыть меню" aria-expanded="false"><span></span><span></span><span></span></button>
+ </div>
+</header>
+<nav class="drawer" id="drawer" aria-label="Мобильное меню">
+ <a href="services.html">Услуги</a><a href="projects.html">Проекты</a><a href="about.html">О студии</a><a href="architects.html">Архитекторам</a><a href="news.html">Гайды</a><a href="contacts.html">Контакты</a>
+</nav>
+
+<div class="page-head"><div class="container">
+ <div class="crumbs"><a href="index.html">Главная</a> / Контакты</div>
+ <h1>Контакты</h1>
+ <p>Позвоните, напишите в мессенджер или оставьте заявку — ответим в течение 15 минут в рабочее время.</p>
+</div></div>
+
+<section class="section"><div class="container">
+ <div class="contacts-grid">
+  <div class="contact-card">
+   <h3>Москва · Шоурум и офис</h3>
+   <p>пр. Проспект Мира, 1<br>Ежедневно 09:00–21:00<br><br>
+   <a class="gold" href="tel:+79000000000">+7 (900) 000-00-00</a><br>
+   <a class="gold" href="mailto:info@studio-55.ru">info@studio-55.ru</a></p>
+  </div>
+  <div class="contact-card">
+   <h3>Сочи · Салон и производство</h3>
+   <p>ул. Приморская, 15<br>Ежедневно 09:00–20:00<br><br>
+   <a class="gold" href="tel:+79000000001">+7 (900) 000-00-01</a><br>
+   <a class="gold" href="mailto:sochi@studio-55.ru">sochi@studio-55.ru</a></p>
+  </div>
+ </div>
+ <div class="map-ph" style="margin-top:22px">Здесь интерактивная карта (демо-режим прототипа)</div>
+</div></section>
+
+<section class="section" id="form" style="background:var(--bg2)"><div class="container">
+ <h2>Оставить заявку</h2>
+ <p class="lead">Пришлите планы или фото дома — рассчитаем стоимость за 1 рабочий день.</p>
+ <form class="form-wrap lead-form">
+  <div class="field"><label for="f-name">Ваше имя</label><input id="f-name" type="text" required placeholder="Иван"></div>
+  <div class="field"><label for="f-phone">Телефон</label><input id="f-phone" type="tel" required placeholder="+7 (___) ___-__-__"></div>
+  <div class="field"><label for="f-city">Город объекта</label><select id="f-city"><option>Москва и область</option><option>Сочи / Краснодарский край</option><option>Другой регион</option></select></div>
+  <div class="field"><label for="f-task">Задача</label><textarea id="f-task" rows="3" placeholder="Панорама в гостиной, проём 6×3 м…"></textarea></div>
+  <div class="upload-row">
+   <label class="file-btn" for="f-file">📎 Прикрепить план или фото</label>
+   <input id="f-file" type="file" accept=".jpg,.jpeg,.png,.pdf,.dwg" hidden>
+   <span id="file-name"></span>
+  </div>
+  <div class="messengers">
+   <a class="msg-btn msg-wa" href="#" onclick="return false">Написать в WhatsApp</a>
+   <a class="msg-btn msg-tg" href="#" onclick="return false">Написать в Telegram</a>
+  </div>
+  <label class="consent"><input type="checkbox" required><span>Согласен с <a class="gold" href="#">политикой обработки персональных данных</a></span></label>
+  <button class="btn btn-gold" type="submit">Отправить заявку</button>
+  <div class="form-ok">✓ Спасибо! Заявка принята (демо-режим). Менеджер свяжется в течение 15 минут.</div>
+ </form>
+</div></section>
+
+<footer><div class="container">
+ <span>© 2026 STUDIO-55 · Премиальное остекление домов и коттеджей</span>
+ <span><a href="#">ВКонтакте</a> · <a href="#">Политика конфиденциальности</a></span>
+</div></footer>
+
+<div class="sticky-cta">
+ <a class="call" href="tel:+79000000000">✆ Позвонить</a>
+ <a class="talk" href="#form">Обсудить проект</a>
+</div>
+<button class="to-top" id="to-top" aria-label="Наверх">↑</button>
+<div class="cookie" id="cookie">Сайт использует cookie для аналитики. <br><button id="cookie-ok">Понятно</button></div>
+<script src="js/main.js"></script>
+</body>
+</html>
