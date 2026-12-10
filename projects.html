@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Проекты остекления — портфолио более 500 объектов | STUDIO-55</title>
+<meta name="description" content="Портфолио выполненных проектов панорамного остекления: коттеджи в Москве, Подмосковье и Сочи. Николина Гора, Летово, Мансарда, Калуга и другие объекты.">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>
+ <div class="container nav">
+  <a class="logo" href="index.html">STUDIO<span>55</span></a>
+  <ul class="menu">
+   <li><a href="services.html">Услуги</a></li>
+   <li><a class="active" href="projects.html">Проекты</a></li>
+   <li><a href="about.html">О студии</a></li>
+   <li><a href="architects.html">Архитекторам</a></li>
+   <li><a href="news.html">Гайды</a></li>
+   <li><a href="contacts.html">Контакты</a></li>
+  </ul>
+  <a class="nav-phone" href="tel:+79000000000" aria-label="Позвонить">✆</a>
+  <button class="burger" id="burger" aria-label="Открыть меню" aria-expanded="false"><span></span><span></span><span></span></button>
+ </div>
+</header>
+<nav class="drawer" id="drawer" aria-label="Мобильное меню">
+ <a href="services.html">Услуги</a><a href="projects.html">Проекты</a><a href="about.html">О студии</a><a href="architects.html">Архитекторам</a><a href="news.html">Гайды</a><a href="contacts.html">Контакты</a>
+</nav>
+
+<div class="page-head"><div class="container">
+ <div class="crumbs"><a href="index.html">Главная</a> / Проекты</div>
+ <h1>Реализованные объекты</h1>
+ <p>Более 500 сданных объектов в Москве, области и Сочи. Ниже — избранные проекты: от панорам в пол до зимних садов со скользящим сводом.</p>
+</div></div>
+
+<section class="section"><div class="container">
+ <div class="grid grid-3" id="gallery"></div>
+ <p style="margin-top:32px;color:var(--muted);font-size:14px">Показаны 12 из 500+ объектов. Полное портфолио с описаниями — по запросу в <a class="gold" href="contacts.html#form">форме заявки</a>.</p>
+</div></section>
+
+<section class="section center" style="background:var(--bg2)"><div class="container">
+ <h2>Хотите так же?</h2>
+ <p class="lead" style="margin:0 auto 28px">Пришлите план дома или фото фасада — предложим решение и смету за 1 рабочий день.</p>
+ <a class="btn btn-gold" href="contacts.html#form">Получить расчёт</a>
+</div></section>
+
+<footer><div class="container">
+ <span>© 2026 STUDIO-55 · Премиальное остекление домов и коттеджей</span>
+ <span><a href="#">ВКонтакте</a> · <a href="#">Политика конфиденциальности</a></span>
+</div></footer>
+
+<div class="sticky-cta">
+ <a class="call" href="tel:+79000000000">✆ Позвонить</a>
+ <a class="talk" href="contacts.html#form">Обсудить проект</a>
+</div>
+<button class="to-top" id="to-top" aria-label="Наверх">↑</button>
+<div class="cookie" id="cookie">Сайт использует cookie для аналитики. <br><button id="cookie-ok">Понятно</button></div>
+
+<script>
+// Галерея проектов: фото подгружаются лениво, подписи — из массива
+const projects = [
+ ["varvarka14_1_t","Варварка, 14","Витражное остекление исторического здания"],
+ ["1796676128_1_t","Барвиха","Панорама гостиной 7×3,5 м"],
+ ["1796670515_1_t","Жуковка","Раздвижной портал 9 м на террасу"],
+ ["1651946406_1_t","Подмосковье","Зимний сад с скользящим сводом"],
+ ["1783176307_1_t","Сочи","Панорамный фасад у моря"],
+ ["1796675627_1_t","Новая Рига","Подъёмно-поворотная группа 4,5 м"],
+ ["1650441858_1_t","Калуга","Остекление атриума 42 м²"],
+ ["1651945883_1_t","Дедовское","Стёкла в пол в гостиной"],
+ ["1783175712_1_t","Летово","Панорама 6×3 м с видом на лес"],
+ ["1759864137_1_t","Звенигород","Фальцевый свод над мансардой"],
+ ["1783177165_1_t","Москва-Сити","Остекление пентхауса"],
+ ["1652381264_1_t","Истра","Несущий фасад без стоек"]
+];
+const g = document.getElementById('gallery');
+g.innerHTML = projects.map((p,i)=>`<a class="card" href="#gallery"><div class="thumb" style="background-image:url('https://studio-55.ru/img/project/${p[0]}.jpg')" ${i>2?'loading="lazy"':''}></div><div class="body"><h3>${p[1]}</h3><p>${p[2]}</p></div></a>`).join('');
+</script>
+<script src="js/main.js"></script>
+</body>
+</html>
